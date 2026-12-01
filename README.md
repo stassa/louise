@@ -16,19 +16,19 @@ github Issue or send a pull request.
 Table of contents
 -----------------
 
-[Overview](#overview)  
-[Capabilities](#capabilities)  
-[Learning logic programs with Louise](#learning-logic-programs-with-louise)  
-[Learning with metarules](#learning-with-metarules)  
-[Learning metarules with TOIL](#learning-metarules-with-toil)  
-[Pretty-printing metarules](#pretty-printing-metarules)  
-[Controlling the Vanilla meta-interpreter](#controlling-the-vanilla-meta-interpreter)  
-[Debugging training data](#debugging-training-data)  
-[Debugging learning attempts](#debugging-learning-attempts)  
-[Experiment scripts](#experiment-scripts)  
-[Further documentation](#further-documentation)  
-[Citing Louise](#citing-louise)  
-[Bibliography](#bibliography)  
+- [Overview](#overview)
+- [Capabilities](#capabilities)
+- [Learning logic programs with Louise](#learning-logic-programs-with-louise)
+- [Learning with metarules](#learning-with-metarules)
+- [Learning metarules with TOIL](#learning-metarules-with-toil)
+- [Pretty-printing metarules](#pretty-printing-metarules)
+- [Controlling the Vanilla meta-interpreter](#controlling-the-vanilla-meta-interpreter)
+- [Debugging training data](#debugging-training-data)
+- [Debugging learning attempts](#debugging-learning-attempts)
+- [Experiment scripts](#experiment-scripts)
+- [Further documentation](#further-documentation)
+- [Citing Louise](#citing-louise)
+- [Bibliography](#bibliography)
 
 Overview
 --------
